@@ -1,0 +1,6 @@
+| Identificador | HU012 |
+|---|---|
+| Nombre | Visualizar aplicación en diferentes dispositivos |
+| Descripción | Como chef ejecutivo, quiero que CookHub se adapte a diferentes tamaños de pantalla, para poder utilizar sus funcionalidades correctamente desde distintos dispositivos. |
+| Criterios de aceptación | * La interfaz de CookHub debe adaptarse correctamente a diferentes tamaños de pantalla.<br><br>* Los elementos de la interfaz, como menús, botones, formularios, tablas y textos, deben ajustarse al tamaño de la pantalla sin superponerse ni quedar fuera del área visible.<br><br>* El contenido debe permanecer legible en los diferentes tamaños de pantalla.<br><br>* Las tablas y listados deben adaptarse a pantallas pequeñas sin afectar la consulta de la información.<br><br>* Los formularios de creación y edición deben permitir visualizar y utilizar correctamente todos sus campos en diferentes tamaños de pantalla.<br><br>* La navegación de la aplicación debe mantenerse accesible y funcional en los diferentes dispositivos. |
+| Mockups | No aplica. La historia corresponde a un requerimiento transversal de diseño responsive y se valida mediante pruebas en diferentes tamaños de pantalla. |
