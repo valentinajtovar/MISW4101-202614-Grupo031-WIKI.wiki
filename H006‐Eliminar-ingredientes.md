@@ -1,0 +1,6 @@
+| Identificador | HU006 |
+|---|---|
+| Nombre | Eliminar ingredientes |
+| Descripción | Como chef ejecutivo, quiero eliminar ingredientes que no estén asociados a ninguna receta, para mantener actualizado el inventario sin afectar las recetas existentes. |
+| Criterios de aceptación | * Cada ingrediente debe tener disponible la opción **Eliminar** en la sección de gestión de ingredientes.<br><br>* Antes de eliminar un ingrediente, el sistema debe mostrar una ventana de confirmación indicando el ingrediente que se desea eliminar.<br><br>* Si el ingrediente está asociado a una o más recetas, el sistema no debe permitir su eliminación y debe informar al usuario sobre la restricción.<br><br>* Si el ingrediente no está asociado a ninguna receta, el usuario debe poder confirmar su eliminación.<br><br>* Al confirmar la eliminación de un ingrediente no asociado a recetas, este debe desaparecer del listado de ingredientes.<br><br>* Si el usuario selecciona **Cancelar** en la ventana de confirmación, el ingrediente no debe ser eliminado.<br><br>* En caso de que ocurra un error durante la eliminación, se debe informar al usuario y mantener el ingrediente registrado. |
+| Mockups | <img alt="imagen" src="https://github.com/user-attachments/assets/04f1c840-92ec-4db3-905b-be5afc6ca9e0" /> |
