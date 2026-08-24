@@ -1,0 +1,6 @@
+| Identificador | HU004 |
+|---|---|
+| Nombre | Consultar ingredientes |
+| Descripción | Como chef ejecutivo, quiero visualizar el listado de ingredientes ordenado alfabéticamente, mostrando nombre, tipo, unidad de medida y disponibilidad, para consultar y administrar el inventario. |
+| Criterios de aceptación | * Al acceder a la sección **Gestión de Ingredientes**, se debe mostrar el listado de ingredientes registrados.<br><br>* Los ingredientes deben mostrarse ordenados alfabéticamente por **nombre**.<br><br>* Cada ingrediente debe mostrar su **nombre, tipo, unidad de medida y estado de disponibilidad**.<br><br>* La disponibilidad debe mostrarse de forma clara, indicando si el ingrediente está **disponible o no disponible**.<br><br>* El listado debe mostrar la cantidad de **recetas asociadas** a cada ingrediente.<br><br>* Para cada ingrediente deben estar disponibles las acciones de **editar y eliminar**, según las reglas del sistema.<br><br>* La pantalla debe permitir acceder a la opción **Nuevo Ingrediente** para registrar un nuevo ingrediente. |
+| Mockups | <img alt="imagen" src="https://github.com/user-attachments/assets/ab3c8272-eb5f-4a29-a0a6-1b40255f181c" /><br><br><<img alt="imagen" src="https://github.com/user-attachments/assets/2bcf2678-37f3-44c4-9e0f-4f06e1ad628e" /> |
