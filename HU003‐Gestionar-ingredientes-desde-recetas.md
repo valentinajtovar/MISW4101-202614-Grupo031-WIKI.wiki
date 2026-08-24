@@ -6,5 +6,5 @@
 | Mockups | <img alt="imagen" src="https://github.com/user-attachments/assets/45d5b993-3b48-43b3-b6e5-86a6bb63a93a" />|
 | Mockups | <img alt="imagen" src="https://github.com/user-attachments/assets/c06c6321-35ca-4908-ae45-104c2a017929" />|
 | Mockups | <img alt="imagen" src="https://github.com/user-attachments/assets/3f170cb0-900e-4529-9703-9620a8f645c6" />|
-
+| Autor                   | Valentina                  | 
 
