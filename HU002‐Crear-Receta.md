@@ -1,0 +1,7 @@
+| Identificador | HU002 |
+|---|---|
+| Nombre | Crear receta |
+| Descripción | Como chef ejecutivo, quiero registrar una nueva receta con nombre, descripción, tiempo de preparación, dificultad, porciones e ingrediente principal, para mantener actualizado el recetario. |
+| Criterios de aceptación | * El campo **Nombre** debe ser obligatorio y no puede estar vacío.<br><br>* El campo **Descripción** debe ser obligatorio y no puede estar vacío.<br><br>* El campo **Tiempo (minutos)** debe ser obligatorio y debe contener un valor numérico mayor que cero.<br><br>* El campo **Dificultad** debe ser obligatorio y debe permitir seleccionar entre las opciones **Fácil, Media o Difícil**.<br><br>* El campo **Porciones** debe ser obligatorio y debe contener un valor numérico mayor que cero.<br><br>* El campo **Ingrediente Principal** debe ser obligatorio y debe permitir seleccionar un ingrediente registrado.<br><br>* Al seleccionar **Crear Receta**, la información ingresada debe validarse antes de registrar la receta.<br><br>* Si la receta se crea correctamente, debe agregarse al recetario y aparecer en el listado de recetas.<br><br>* El botón **Cancelar** debe permitir abandonar el formulario sin crear la receta.<br><br>* El botón **Gestionar Ingredientes** debe permitir acceder a la gestión de ingredientes para registrar un ingrediente que aún no se encuentre disponible. |
+| Mockups | <img width="1707" height="645" alt="imagen" src="https://github.com/user-attachments/assets/f88770ab-0073-4068-a51f-6ad7a2497612" />
+ |
