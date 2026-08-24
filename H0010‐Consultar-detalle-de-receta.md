@@ -1,0 +1,6 @@
+| Identificador | HU010 |
+|---|---|
+| Nombre | Consultar detalle de receta |
+| Descripción | Como chef ejecutivo, quiero consultar el detalle completo de una receta, incluyendo su ingrediente principal y los demás ingredientes asociados, para conocer toda la información de la preparación. |
+| Criterios de aceptación | * Al seleccionar la opción **Consultar detalle** de una receta, se debe mostrar la información completa de la receta.<br><br>* Se debe mostrar el **nombre** de la receta.<br><br>* Se debe mostrar la **descripción** de la receta.<br><br>* Se debe mostrar el **tiempo de preparación** en minutos.<br><br>* Se debe mostrar el número de **porciones** de la receta.<br><br>* Se debe mostrar la **dificultad** de la receta.<br><br>* Se debe identificar el **ingrediente principal** de la receta.<br><br>* Se deben mostrar los **demás ingredientes asociados** a la receta.<br><br>* El usuario debe poder regresar al listado del recetario mediante la opción **Volver al Recetario**.<br><br>* La información mostrada debe corresponder a los datos registrados para la receta seleccionada. |
+| Mockups | <img alt="imagen" src="https://github.com/user-attachments/assets/4d9fd1e4-bc39-49d2-96ac-af0667ab2479" />|
