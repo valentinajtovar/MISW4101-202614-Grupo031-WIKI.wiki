@@ -3,7 +3,7 @@
 | Nombre | Consultar recetas |
 | Descripción | Como chef ejecutivo, quiero visualizar el listado de recetas disponibles ordenado alfabéticamente, para consultar fácilmente el recetario. |
 | Criterios de aceptación | * Al acceder a la pantalla principal, se debe mostrar el listado de recetas disponibles en la sección **Recetario**.<br><br>* Las recetas deben mostrarse ordenadas alfabéticamente por **nombre**.<br><br>* Cada receta debe mostrar su **nombre, tiempo de preparación, dificultad, porciones e ingrediente principal**.<br><br>* La dificultad de cada receta debe mostrarse de acuerdo con las opciones definidas: **Fácil, Media o Difícil**.<br><br>* El tiempo de preparación debe mostrarse en **minutos**.<br><br>* Las porciones deben indicar el número de personas para las que está destinada la receta.<br><br>* El ingrediente principal asociado a cada receta debe mostrarse en el listado.<br><br>* Cada receta debe contar con las acciones disponibles para **consultar el detalle, editar y eliminar** la receta. |
-| Mockups | <img alt="imagen" src="https://github.com/user-attachments/assets/3040ff00-27dc-4623-a4c8-9ef6cbc5c378" /> <br><br> <img  alt="imagen" src="https://github.com/user-attachments/assets/b35edf53-7962-4437-91f3-a7dacb787d8b" />|
+| Mockups | <img alt="imagen" src="https://github.com/user-attachments/assets/3040ff00-27dc-4623-a4c8-9ef6cbc5c378" /> <br><br> Correccion <img  alt="imagen" src="https://github.com/user-attachments/assets/b35edf53-7962-4437-91f3-a7dacb787d8b" />|
 
 
 
