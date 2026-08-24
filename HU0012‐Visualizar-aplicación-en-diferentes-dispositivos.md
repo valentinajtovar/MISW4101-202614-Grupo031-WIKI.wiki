@@ -6,7 +6,7 @@
 | Mockups | No aplica. La historia corresponde a un requerimiento transversal de diseño responsive y se valida mediante pruebas en diferentes tamaños de pantalla. |
 
 
-### Revisión V1 — HU012 Visualizar aplicación en diferentes dispositivos
+### Revisión V1 
 
 | Criterio | Comentario | Realizado por | Solucionado |
 |---|---|---|---|
