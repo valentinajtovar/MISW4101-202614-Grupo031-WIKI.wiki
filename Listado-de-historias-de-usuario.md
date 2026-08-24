@@ -15,7 +15,6 @@
 | **HU010** | Consultar detalle de receta | Como **chef ejecutivo**, quiero consultar el detalle completo de una receta, incluyendo su ingrediente principal y los demás ingredientes asociados, para conocer toda la información de la preparación. | Valentina Jiménez |
 | **HU011** | Reporte de ingredientes por popularidad | Como **chef ejecutivo**, quiero generar un reporte de ingredientes por popularidad que muestre los ingredientes asociados, el total de recetas por ingrediente y el ingrediente más activo de cada categoría, organizados por popularidad, para identificar los ingredientes más utilizados. | Valentina Jiménez |
 | **HU012** | Visualizar aplicación en diferentes dispositivos | Como **chef ejecutivo**, quiero que CookHub se adapte a diferentes tamaños de pantalla, para poder utilizar sus funcionalidades correctamente desde distintos dispositivos. | Valentina Jiménez |
-| **HU013** | Confirmar operaciones | Como **chef ejecutivo**, quiero recibir una confirmación al crear un registro y una ventana de confirmación antes de eliminarlo, para asegurar que las operaciones se realicen de manera intencional. | Valentina Jiménez |
 
 
 ### HU001 — Revisión
@@ -125,14 +124,5 @@
 | Completo | Cumple. Especifica que la aplicación debe adaptarse a diferentes tamaños de pantalla. | Valentina |
 | Consistente | Cumple. Corresponde al requerimiento de diseño responsive. | Valentina |
 | Independiente | Cumple. Puede verificarse independientemente como una característica transversal del sistema. | Valentina |
-
-### HU013 — Revisión
-
-| Criterio | Comentario | Realizado por |
-|---|---|---|
-| Forma | Cumple. Sigue la estructura de usuario, acción y propósito. | Valentina |
-| Completo | Cumple. Incluye la confirmación al crear y la ventana de confirmación antes de eliminar. | Valentina |
-| Consistente | Cumple. Corresponde directamente con el requerimiento de confirmaciones para las operaciones CRUD. | Valentina |
-| Independiente | Cumple. El comportamiento de confirmación puede probarse de forma independiente en las operaciones correspondientes. | Valentina |
 
 
