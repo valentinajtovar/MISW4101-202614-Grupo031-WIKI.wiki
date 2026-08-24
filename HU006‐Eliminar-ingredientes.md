@@ -6,7 +6,7 @@
 | Mockups | <img alt="imagen" src="https://github.com/user-attachments/assets/04f1c840-92ec-4db3-905b-be5afc6ca9e0" /> |
 
 
-### Revisión V1
+### Revisión 
 
 | Criterio | Comentario | Realizado por | Solucionado |
 |---|---|---|---|
