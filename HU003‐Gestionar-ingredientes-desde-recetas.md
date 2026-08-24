@@ -8,3 +8,17 @@
 | Mockups | <img alt="imagen" src="https://github.com/user-attachments/assets/3f170cb0-900e-4529-9703-9620a8f645c6" />|
 | Autor                   | Valentina                  | 
 
+
+
+## Revisión
+
+| Criterio | Comentario | Realizado por | Solucionado |
+|---|---|---|---|
+| Completo | Cumple. La historia detallada especifica el acceso a la gestión de ingredientes desde la creación o edición de una receta, la consulta del listado de ingredientes, la creación de nuevos ingredientes, los campos requeridos, sus validaciones, las opciones de cancelar y regresar, y la disponibilidad del nuevo ingrediente para las recetas. | Valentina Jiménez | Sí |
+| Consistente | Cumple. La descripción, los criterios de aceptación y los mockups son coherentes entre sí. Los mockups representan la pantalla de gestión de ingredientes y el formulario para crear un nuevo ingrediente, incluyendo los campos Nombre, Tipo, Unidad de Medida y disponibilidad. | Valentina Jiménez | Sí |
+| Negociable | Cumple. La historia define la funcionalidad y el resultado esperado, pero permite acordar durante el desarrollo aspectos de navegación, presentación y detalles de implementación sin cambiar el objetivo principal. | Valentina Jiménez | Sí |
+| Valiosa | Cumple. La historia aporta valor al chef ejecutivo porque permite registrar ingredientes que aún no existen en el inventario mientras se crea o edita una receta, agilizando la gestión de ingredientes y recetas. | Valentina Jiménez | Sí |
+| Estimable | Cumple. El alcance está claramente delimitado mediante las pantallas, campos, acciones y validaciones requeridas, por lo que es posible estimar el esfuerzo necesario para desarrollar la funcionalidad. | Valentina Jiménez | Sí |
+| Pequeña | No cumple completamente. La historia incluye varias funcionalidades relacionadas: navegación desde creación o edición de recetas, consulta de ingredientes, creación de ingredientes, validaciones y retorno a la receta. Por su alcance, podría ser conveniente dividirla en historias más pequeñas. | Valentina Jiménez | No |
+| Comprobable | Cumple. Los criterios de aceptación permiten verificar mediante pruebas el acceso a la gestión, la visualización de ingredientes, la creación y cancelación de ingredientes, las validaciones de los campos, el regreso a la pantalla anterior y la disponibilidad del ingrediente creado para las recetas. Los mockups permiten comprobar la interfaz esperada. | Valentina Jiménez | Sí |
+
